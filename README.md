@@ -1,191 +1,198 @@
-<!-- ============================================================
-     Replace every YOUR_GITHUB_USERNAME below with your GitHub username.
-     Also fill in YOUR_LINKEDIN and YOUR_EMAIL (or delete those badges).
-     ============================================================ -->
+# 👋 Hey, I'm Jay Prakash Bind
 
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f2c,50:0b3d91,100:00d4ff&height=220&section=header&text=Hey,%20I'm%20Jay%20👋&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Infrastructure%20•%20Machine%20Learning%20•%20Full-Stack&descAlignY=58&descSize=18" width="100%"/>
+### AI Engineer | Machine Learning | Generative AI | Agentic AI
 
-<!-- Typing animation -->
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Automating+enterprise+infrastructure+%E2%9A%99%EF%B8%8F;Building+AI-powered+security+tools+%F0%9F%9B%A1%EF%B8%8F;Shipping+full-stack+products+%F0%9F%9A%80;Teaching+code+on+YouTube+%F0%9F%8E%A5" alt="Typing SVG" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:1B1464,100:00D4FF&height=220&section=header&text=Building%20Intelligent%20Systems&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20Ideas%20Into%20Real-World%20AI%20Products&descAlignY=58&descSize=16" width="100%" />
 </p>
 
-<!-- Badges -->
 <p align="center">
-  <a href="https://www.youtube.com/channel/UCZnkti7aeEmQ7CzumqEEsLg"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Say%20Hi-00D4FF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=0b3d91&label=PROFILE+VIEWS"/>
+  <a href="https://github.com/codejay411">
+    <img src="https://komarev.com/ghpvc/?username=codejay411&style=for-the-badge&color=blueviolet" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20Engineering-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-Innovation-success?style=for-the-badge" />
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## 🧠 About Me
 
-```yaml
-name: Jay
-roles:
-  - Infrastructure Automation Engineer
-  - Machine Learning Builder
-  - Full-Stack Developer
-  - YouTube Creator
-day_job:
-  - Enterprise automation across MicroStrategy, Axway & CyberArk
-  - Production-grade Python pipelines with secure credential handling
-after_hours:
-  - AI security tools (intrusion & malware detection)
-  - AI-driven video editing for creators
-  - CodeJay — a coding education & community platform
-currently_learning: [LangGraph agents, MLOps, real-time stream processing]
-fun_fact: "If I do something twice, I write a script for it."
-```
+I'm an AI Engineer passionate about designing, developing, and deploying intelligent systems that solve real-world problems.
+
+Currently working as a **Software Engineer at Wells Fargo**, with a focus on AI/ML, data science, automation, and intelligent engineering solutions.
+
+My interests go beyond building models. I enjoy engineering complete AI products — from data pipelines and model development to LLM-powered applications, autonomous agents, and production-ready systems.
+
+- 🔭 Working on: **Generative AI, Agentic AI & Autonomous Systems**
+- 🧠 Exploring: LLMs, RAG, Multi-Agent Architectures & AI Engineering
+- ⚙️ Interested in: Production AI, MLOps, Cloud & Scalable Systems
+- 🚀 Building: [CodeJay](https://codejay-frontend.vercel.app) — An educational technology platform
+- 🎯 Mission: Build intelligent products that create meaningful impact.
+- 📺 Sharing my learning journey on YouTube: **CodeJay**
+
+---
+
+## ⚡ My Engineering Universe
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,typescript,sql" />
+</p>
+
+### Artificial Intelligence & Machine Learning
+- Machine Learning & Deep Learning
+- Natural Language Processing
+- Computer Vision
+- TensorFlow, PyTorch, Keras, Scikit-learn
+- Hugging Face Transformers
+- YOLO, CNNs, Transfer Learning
+
+### Generative AI & Agentic Systems
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- Multi-Agent Systems
+- AI Agents & Tool Calling
+- Prompt Engineering & LLM Evaluation
+- Vector Search & Semantic Retrieval
+
+### Backend & Development
+- Python, Django, FastAPI, Flask
+- REST APIs & Microservices
+- Next.js & React
+- MongoDB & MySQL
+
+### Cloud, DevOps & Data
+- Microsoft Azure & Google Cloud Platform
+- Vertex AI & BigQuery
+- Docker & Kubernetes
+- Git & GitHub
+- Power BI
+- CI/CD & Automation
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,mongodb,mysql,docker,kubernetes,azure,gcp,git,github" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🤖 AI & Agentic Systems
 
-### 🎬 AI Video Editor
-Drop in raw footage, get an upload-ready YouTube video (long-form **or** Shorts).
-Whisper transcription → filler/silence & retake removal → AI hook scoring → auto B-roll, transitions, captions, loudness normalization → SEO metadata & thumbnails.
-Built entirely on free/open-source tools.
+| Project | Description |
+|---|---|
+| AI Financial Crime Investigation Copilot | Intelligent investigation assistance for financial crime operations |
+| Autonomous Trading Platform | AI-powered market analysis, strategy evaluation and paper trading |
+| AI Incident Investigation Assistant | LLM-powered incident analysis and root cause investigation |
+| Enterprise Document Intelligence | Intelligent document processing and knowledge retrieval |
+| AI Mentor – CodeJay | Personalized AI learning assistant with student progress tracking |
 
-`Python` `Whisper` `FFmpeg` `MoviePy` `PySceneDetect` `Streamlit` `Hugging Face`
+### 🧠 Machine Learning & Computer Vision
 
-</td>
-<td width="50%" valign="top">
+| Project | Description |
+|---|---|
+| Data Quality Defect Prediction | ML-based prediction of data quality issues |
+| Vegetable Disease Classification | CNN-based image classification system |
+| Car Parking Space Detection | Computer vision-based parking space detection |
+| Wheat Detection | YOLO-based object detection |
+| Image Anomaly Detection | Deep learning-based anomaly identification |
 
-### 🛡️ AI Intrusion Detection System
-Hybrid IDS watching **network traffic and host logs**, combining ML anomaly detection with signature-based rules for both real-time and batch analysis.
-
-`Python` `Scikit-learn` `PyTorch` `Network Forensics` `SIEM`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🦠 Multi-Agent Malware Detection
-A LangGraph-style agent pipeline for malware analysis with a Streamlit front-end — zero Plotly, every chart hand-built in HTML/CSS/SVG, paired with a Flask API backend.
-
-`LangGraph` `Streamlit` `Flask` `Python`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎓 CodeJay
-A full-stack coding education & community platform: Student/Teacher/Admin dashboards, live code execution, XP & streaks, AI Study Buddy, peer code review and verifiable certificates.
-
-`Next.js 14` `TypeScript` `Tailwind` `Node/Express` `PostgreSQL` `Prisma` `Redis` `Socket.io` `Judge0`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📦 Enterprise File Delivery Automation
-Production Python service that moves MicroStrategy subscription output from Axway SFTP to SMB/NAS targets — CyberArk EPV credential retrieval, per-subscription routing, checksum verification, retries, and MicroStrategy REST API filtering for completed jobs only.
-
-`Python` `SFTP` `SMB` `CyberArk` `MicroStrategy REST API` `Axway`
-
-</td>
-</tr>
-</table>
+> Explore my repositories for implementation details, experiments, and ongoing development.
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 Professional Experience
 
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,bash,powershell,sql&theme=dark" />
+**Software Engineer — Wells Fargo**
+
+Working on engineering solutions involving:
+
+- AI/ML-driven problem solving.
+- Intelligent automation and workflow optimization.
+- Data quality and anomaly detection.
+- Internal chatbot and BI support solutions.
+- Enterprise application integrations.
+
+**Selected Engineering Impact**
+
+- Reduced BI support workload by approximately 30% through chatbot development.
+- Automated SharePoint-to-Jira workflows, eliminating manual processing.
+- Developed automation scripts that reduced operational workload by approximately 50%.
+- Worked on ML initiatives for predicting data quality defects.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=codejay411&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codejay411&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-**AI / ML**
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="48"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="48"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="48"/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=codejay411&theme=tokyonight&hide_border=true" width="80%" />
 </p>
 
-**Web**
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,flask,fastapi&theme=dark" />
-</p>
-
-**Data & Infra**
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,docker,linux,git,github,githubactions&theme=dark" />
-</p>
-
-**Enterprise**
-<p>
-  <img src="https://img.shields.io/badge/MicroStrategy-D9232E?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Axway-0F2C4D?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CyberArk-00A0DF?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white"/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codejay411&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## 🏆 Certifications & Achievements
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0a0f2c&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0a0f2c&title_color=00d4ff&text_color=c9d1d9&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0a0f2c&ring=00d4ff&fire=00d4ff&currStreakLabel=00d4ff&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0a0f2c&color=00d4ff&line=0b3d91&point=ffffff&area=true&hide_border=true" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
-</p>
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- Microsoft Certified: Azure Data Scientist Associate (DP-100)
+- First Position in Data Science Competition
+- Selected in Hackathon
 
 ---
 
-## 🎥 Latest From My YouTube Channel
+## 🎥 Beyond Coding — CodeJay
+
+I believe in learning by building and sharing knowledge with the developer community.
+
+Through CodeJay, I share content around:
+
+- Artificial Intelligence & Machine Learning
+- Generative AI and LLMs
+- Agentic AI and AI Engineering
+- Hands-on projects and practical tutorials
+- My journey of building real-world AI products
 
 <p align="center">
-  <a href="https://www.youtube.com/channel/UCZnkti7aeEmQ7CzumqEEsLg">
-    <img src="https://img.shields.io/badge/Watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <a href="https://www.youtube.com/@codejay">
+    <img src="https://img.shields.io/badge/YouTube-CodeJay-red?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://codejay-frontend.vercel.app">
+    <img src="https://img.shields.io/badge/Website-CodeJay-blue?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 
-<!-- YOUTUBE:START -->
-<!-- Auto-filled by .github/workflows/youtube.yml -->
-<!-- YOUTUBE:END -->
-
 ---
 
-## 🐍 Contribution Snake
+## 🤝 Let's Connect
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
-  </picture>
+  <a href="https://www.linkedin.com/in/jayprakashbind/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/codejay411">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.youtube.com/@codejay">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" />
+  </a>
 </p>
 
 ---
 
-## 🤝 Let's Build Something
-
 <p align="center">
-  I'm always up for conversations about <b>automation</b>, <b>AI security</b>, <b>creator tooling</b> and <b>developer education</b>.<br/>
-  Open an issue on any repo, or reach out — let's ship something cool. ⚡
+  ### 💡 Think. Build. Experiment. Engineer. Repeat.
+  **Building the future, one intelligent system at a time.**
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0b3d91,100:0a0f2c&height=120&section=footer" width="100%"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:1B1464,100:090979&height=120&section=footer" width="100%" />
+</p>
