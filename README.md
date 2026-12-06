@@ -27,56 +27,9 @@ My interests go beyond building models. I enjoy engineering complete AI products
 - 🔭 Working on: **Generative AI, Agentic AI & Autonomous Systems**
 - 🧠 Exploring: LLMs, RAG, Multi-Agent Architectures & AI Engineering
 - ⚙️ Interested in: Production AI, MLOps, Cloud & Scalable Systems
-- 🚀 Building: [CodeJay](https://codejay-frontend.vercel.app) — An educational technology platform
+- 🚀 Building: [CodeJay](https://www.youtube.com/channel/UCZnkti7aeEmQ7CzumqEEsLg) — An educational technology platform
 - 🎯 Mission: Build intelligent products that create meaningful impact.
 - 📺 Sharing my learning journey on YouTube: **CodeJay**
-
----
-
-## ⚡ My Engineering Universe
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,typescript,sql&theme=dark" alt="Programming languages"/>
-</p>
-
-### Artificial Intelligence & Machine Learning
-
-- Machine Learning & Deep Learning
-- Natural Language Processing
-- Computer Vision
-- TensorFlow, PyTorch, Keras, Scikit-learn
-- Hugging Face Transformers
-- YOLO, CNNs, Transfer Learning
-
-### Generative AI & Agentic Systems
-
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain & LangGraph
-- Multi-Agent Systems
-- AI Agents & Tool Calling
-- Prompt Engineering & LLM Evaluation
-- Vector Search & Semantic Retrieval
-
-### Backend & Development
-
-- Python, Django, FastAPI, Flask
-- REST APIs & Microservices
-- Next.js & React
-- MongoDB & MySQL
-
-### Cloud, DevOps & Data
-
-- Microsoft Azure & Google Cloud Platform
-- Vertex AI & BigQuery
-- Docker & Kubernetes
-- Git & GitHub
-- Power BI
-- CI/CD & Automation
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,mongodb,mysql,docker,kubernetes,azure,gcp,git,github&theme=dark" alt="Frameworks, databases and cloud tools"/>
-</p>
 
 ---
 
@@ -103,27 +56,6 @@ My interests go beyond building models. I enjoy engineering complete AI products
 | Image Anomaly Detection | Deep learning-based anomaly identification |
 
 > Explore my repositories for implementation details, experiments, and ongoing development.
-
----
-
-## 💼 Professional Experience
-
-**Software Engineer — Wells Fargo**
-
-Working on engineering solutions involving:
-
-- AI/ML-driven problem solving.
-- Intelligent automation and workflow optimization.
-- Data quality and anomaly detection.
-- Internal chatbot and BI support solutions.
-- Enterprise application integrations.
-
-**Selected Engineering Impact**
-
-- Reduced BI support workload by approximately 30% through chatbot development.
-- Automated SharePoint-to-Jira workflows, eliminating manual processing.
-- Developed automation scripts that reduced operational workload by approximately 50%.
-- Worked on ML initiatives for predicting data quality defects.
 
 ---
 
