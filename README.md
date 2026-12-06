@@ -62,11 +62,6 @@ My interests go beyond building models. I enjoy engineering complete AI products
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=codejay411&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codejay411&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=codejay411&theme=tokyonight&hide_border=true" width="80%" alt="GitHub streak"/>
 </p>
 
