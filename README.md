@@ -70,10 +70,6 @@ My interests go beyond building models. I enjoy engineering complete AI products
   <img src="https://streak-stats.demolab.com?user=codejay411&theme=tokyonight&hide_border=true" width="80%" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codejay411&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-</p>
-
 ---
 
 ## 🏆 Certifications & Achievements
