@@ -1,136 +1,197 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:171044,100:00E5FF&height=200&section=header&text=JAY%20PRAKASH%20BIND&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20ENGINEER%20%7C%20BUILDING%20INTELLIGENT%20SYSTEMS&descSize=14&descAlignY=58" width="100%"/>
-</p>
+# 👋 Hey, I'm Jay Prakash Bind
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Engineering+the+Future+with+AI;Building+Autonomous+Intelligent+Systems;Generative+AI+%7C+Agentic+AI+%7C+ML;Turning+Ideas+into+Real+Products" />
-</p>
+### AI Engineer | Machine Learning | Generative AI | Agentic AI
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jayprakashbind/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=00E5FF" alt="LinkedIn"/>
-  </a>
-  <a href="https://codejay-frontend.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-0A0A0A?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio"/>
-  </a>
-  <a href="https://www.youtube.com/@codejay">
-    <img src="https://img.shields.io/badge/YOUTUBE-0A0A0A?style=for-the-badge&logo=youtube&logoColor=FF0033" alt="YouTube"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:1B1464,100:00D4FF&height=220&section=header&text=Building%20Intelligent%20Systems&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Turning%20Ideas%20Into%20Real-World%20AI%20Products&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:1B1464,100:00D4FF\&height=220\&section=header\&text=Building%20Intelligent%20Systems\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Turning%20Ideas%20Into%20Real-World%20AI%20Products\&descAlignY=58\&descSize=16)" width="100%" />
+\</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=codejay411&style=flat-square&color=00E5FF&label=PROFILE+VISITORS" alt="Profile visitors"/>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/codejay411](https://github.com/codejay411)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=codejay411&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=codejay411\&style=for-the-badge\&color=blueviolet)" />
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%20Engineering-blue?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20Engineering-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Open%20to-Innovation-success?style=for-the-badge](https://img.shields.io/badge/Open%20to-Innovation-success?style=for-the-badge)" />
+\</p>
 
 ---
 
-<h3 align="center">◈ TECHNOLOGY MATRIX ◈</h3>
+## 🧠 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,pytorch,tensorflow&theme=dark" alt="Programming and AI technologies"/>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,mongodb,mysql&theme=dark" alt="Backend and frontend technologies"/>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,git,github,vscode&theme=dark" alt="Cloud and development tools"/>
-</p>
+I'm an AI Engineer passionate about designing, developing, and deploying intelligent systems that solve real-world problems.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GENERATIVE_AI-00E5FF?style=flat-square&labelColor=050816" alt="Generative AI"/>
-  <img src="https://img.shields.io/badge/AGENTIC_AI-BD93F9?style=flat-square&labelColor=050816" alt="Agentic AI"/>
-  <img src="https://img.shields.io/badge/RAG-00E5FF?style=flat-square&labelColor=050816" alt="RAG"/>
-  <img src="https://img.shields.io/badge/LLM_ENGINEERING-BD93F9?style=flat-square&labelColor=050816" alt="LLM Engineering"/>
-  <img src="https://img.shields.io/badge/COMPUTER_VISION-00E5FF?style=flat-square&labelColor=050816" alt="Computer Vision"/>
-</p>
+Currently working as a **Software Engineer at Wells Fargo**, with a focus on AI/ML, data science, automation, and intelligent engineering solutions.
+
+My interests go beyond building models. I enjoy engineering complete AI products — from data pipelines and model development to LLM-powered applications, autonomous agents, and production-ready systems.
+
+- 🔭 Working on: **Generative AI, Agentic AI & Autonomous Systems**
+- 🧠 Exploring: LLMs, RAG, Multi-Agent Architectures & AI Engineering
+- ⚙️ Interested in: Production AI, MLOps, Cloud & Scalable Systems
+- 🚀 Building: [CodeJay](https://codejay-frontend.vercel.app) — An educational technology platform
+- 🎯 Mission: Build intelligent products that create meaningful impact.
+- 📺 Sharing my learning journey on YouTube: **CodeJay**
 
 ---
 
-<h3 align="center">◈ PROJECTS IN MY LAB ◈</h3>
+## ⚡ My Engineering Universe
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AGENTIC AI SYSTEMS</h3>
-      Autonomous agents, multi-agent architectures, intelligent workflows and decision systems.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 ENTERPRISE AI</h3>
-      LLM applications, RAG pipelines, document intelligence and financial crime investigation copilots.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📈 AUTONOMOUS TRADING</h3>
-      Market intelligence, algorithmic strategies, technical analysis and paper trading.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎓 CODEJAY</h3>
-      An AI-powered educational ecosystem for developers and learners.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔍 AI INCIDENT INTELLIGENCE</h3>
-      Intelligent incident analysis, anomaly detection and root cause investigation.
-    </td>
-    <td width="50%" valign="top">
-      <h3>👁️ COMPUTER VISION</h3>
-      Deep learning, object detection and real-world image intelligence.
-    </td>
-  </tr>
-</table>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java,js,typescript,sql](https://skillicons.dev/icons?i=python,cpp,java,js,typescript,sql)" />
+\</p>
 
----
+### Artificial Intelligence & Machine Learning
 
-<h3 align="center">◈ GITHUB TELEMETRY ◈</h3>
+- Machine Learning & Deep Learning
+- Natural Language Processing
+- Computer Vision
+- TensorFlow, PyTorch, Keras, Scikit-learn
+- Hugging Face Transformers
+- YOLO, CNNs, Transfer Learning
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=codejay411&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=BD93F9&text_color=FFFFFF" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codejay411&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" alt="Top languages"/>
-</p>
+### Generative AI & Agentic Systems
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codejay411&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=BD93F9&currStreakLabel=00E5FF" width="75%" alt="GitHub contribution streak"/>
-</p>
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- Multi-Agent Systems
+- AI Agents & Tool Calling
+- Prompt Engineering & LLM Evaluation
+- Vector Search & Semantic Retrieval
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codejay411&bg_color=050816&color=00E5FF&line=BD93F9&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
-</p>
+### Backend & Development
+
+- Python, Django, FastAPI, Flask
+- REST APIs & Microservices
+- Next.js & React
+- MongoDB & MySQL
+
+### Cloud, DevOps & Data
+
+- Microsoft Azure & Google Cloud Platform
+- Vertex AI & BigQuery
+- Docker & Kubernetes
+- Git & GitHub
+- Power BI
+- CI/CD & Automation
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,mongodb,mysql,docker,kubernetes,azure,gcp,git,github](https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,mongodb,mysql,docker,kubernetes,azure,gcp,git,github)" />
+\</p>
 
 ---
 
-<h3 align="center">◈ CURRENTLY BUILDING ◈</h3>
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/01-AGENTIC_SYSTEMS-00E5FF?style=for-the-badge&labelColor=050816" alt="Agentic systems"/>
-  <img src="https://img.shields.io/badge/02-LLM_APPLICATIONS-BD93F9?style=for-the-badge&labelColor=050816" alt="LLM applications"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/03-AUTONOMOUS_AI-00E5FF?style=for-the-badge&labelColor=050816" alt="Autonomous AI"/>
-  <img src="https://img.shields.io/badge/04-CODEJAY-BD93F9?style=for-the-badge&labelColor=050816" alt="CodeJay"/>
-</p>
+### 🤖 AI & Agentic Systems
+
+| Project                                  | Description                                                         |
+| ---------------------------------------- | ------------------------------------------------------------------- |
+| AI Financial Crime Investigation Copilot | Intelligent investigation assistance for financial crime operations |
+| Autonomous Trading Platform              | AI-powered market analysis, strategy evaluation and paper trading   |
+| AI Incident Investigation Assistant      | LLM-powered incident analysis and root cause investigation          |
+| Enterprise Document Intelligence         | Intelligent document processing and knowledge retrieval             |
+| AI Mentor – CodeJay                      | Personalized AI learning assistant with student progress tracking   |
+
+### 🧠 Machine Learning & Computer Vision
+
+| Project                          | Description                                   |
+| -------------------------------- | --------------------------------------------- |
+| Data Quality Defect Prediction   | ML-based prediction of data quality issues    |
+| Vegetable Disease Classification | CNN-based image classification system         |
+| Car Parking Space Detection      | Computer vision-based parking space detection |
+| Wheat Detection                  | YOLO-based object detection                   |
+| Image Anomaly Detection          | Deep learning-based anomaly identification    |
+
+> Explore my repositories for implementation details, experiments, and ongoing development.
 
 ---
 
-<h3 align="center">◈ PROFESSIONAL JOURNEY ◈</h3>
+## 💼 Professional Experience
 
-<p align="center">
-  <b>Software Engineer @ Wells Fargo</b>
-  <br/>
-  AI/ML · Data Science · Intelligent Automation · Enterprise Engineering
-</p>
+**Software Engineer — Wells Fargo**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AZURE_AI_FUNDAMENTALS-CERTIFIED-00E5FF?style=flat-square&labelColor=050816" alt="Azure AI Fundamentals"/>
-  <img src="https://img.shields.io/badge/AZURE_DATA_SCIENTIST-CERTIFIED-BD93F9?style=flat-square&labelColor=050816" alt="Azure Data Scientist Associate"/>
-</p>
+Working on engineering solutions involving:
+
+- AI/ML-driven problem solving.
+- Intelligent automation and workflow optimization.
+- Data quality and anomaly detection.
+- Internal chatbot and BI support solutions.
+- Enterprise application integrations.
+
+**Selected Engineering Impact**
+
+- Reduced BI support workload by approximately 30% through chatbot development.
+- Automated SharePoint-to-Jira workflows, eliminating manual processing.
+- Developed automation scripts that reduced operational workload by approximately 50%.
+- Worked on ML initiatives for predicting data quality defects.
 
 ---
 
-<p align="center">
-  <i>"The future isn't just something we predict. It's something we engineer."</i>
-</p>
+## 📊 GitHub Analytics
 
-<h3 align="center">THINK ◈ BUILD ◈ EXPERIMENT ◈ REPEAT</h3>
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=codejay411&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=codejay411\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=codejay411&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=codejay411\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:171044,100:050816&height=120&section=footer" width="100%" alt="Footer banner"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=codejay411&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=codejay411\&theme=tokyonight\&hide_border=true)" width="80%" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=codejay411&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=codejay411\&theme=tokyo-night\&hide_border=true)" width="100%" />
+\</p>
+
+---
+
+## 🏆 Certifications & Achievements
+
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- Microsoft Certified: Azure Data Scientist Associate (DP-100)
+- First Position in Data Science Competition
+- Selected in Hackathon
+
+---
+
+## 🎥 Beyond Coding — CodeJay
+
+I believe in learning by building and sharing knowledge with the developer community.
+
+Through CodeJay, I share content around:
+
+- Artificial Intelligence & Machine Learning
+- Generative AI and LLMs
+- Agentic AI and AI Engineering
+- Hands-on projects and practical tutorials
+- My journey of building real-world AI products
+
+\<p align="center">
+&#x20; \<a href="[https://www.youtube.com/@codejay](https://www.youtube.com/@codejay)">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-CodeJay-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-CodeJay-red?style=for-the-badge\&logo=youtube\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://codejay-frontend.vercel.app](https://codejay-frontend.vercel.app)">
+&#x20;   \<img src="[https://img.shields.io/badge/Website-CodeJay-blue?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-CodeJay-blue?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/jayprakashbind/](https://www.linkedin.com/in/jayprakashbind/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/codejay411](https://github.com/codejay411)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.youtube.com/@codejay](https://www.youtube.com/@codejay)">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge\&logo=youtube)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   ### 💡 Think. Build. Experiment. Engineer. Repeat.   \*\*Building the future, one intelligent system at a time.\*\* \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:1B1464,100:090979&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D4FF,50:1B1464,100:090979\&height=120\&section=footer)" width="100%" /> \</p>
