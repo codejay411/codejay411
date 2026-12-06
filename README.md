@@ -1,102 +1,83 @@
-<!-- Replace YOUR_GITHUB_USERNAME, YOUR_LINKEDIN and YOUR_EMAIL below. -->
+# JAY PRAKASH BIND
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Jay — Infrastructure, AI and Full-Stack Engineer"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=AI%20ENGINEER&fontSize=55&color=0:090979,50:1B1464,100:00D4FF&stroke=00D4FF&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
+</p>
+
+<h3 align="center">
+  Building Intelligent Systems. Engineering the Future.
+</h3>
+
+<p align="center">
+  Generative AI • Agentic AI • Machine Learning • Software Engineering
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/channel/UCZnkti7aeEmQ7CzumqEEsLg"><img src="https://img.shields.io/badge/YouTube-0a1235?style=for-the-badge&logo=youtube&logoColor=FF0000"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a1235?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-0a1235?style=for-the-badge&logo=gmail&logoColor=00D4FF"/></a>
+  <a href="https://www.linkedin.com/in/jayprakashbind/">LinkedIn</a> ·
+  <a href="https://codejay-frontend.vercel.app">Portfolio</a> ·
+  <a href="https://www.youtube.com/@codejay">YouTube</a>
 </p>
 
-<br/>
+---
 
-I automate the boring parts of enterprise infrastructure by day, and build **AI tools for security and creators** by night.
-If I do something twice, I write a script for it.
+### ⚡ TECH STACK
 
-<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,django,react,nextjs,mongodb,mysql,docker,kubernetes,azure,gcp,git&perline=7" />
+</p>
 
-## ⚡ What I'm building
+---
+
+### 🚀 SELECTED PROJECTS
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-#### 🎬 AI Video Editor
-Raw footage in, upload-ready YouTube video out. It cuts fillers and bad takes, adds B-roll, transitions and captions, then writes the title and makes the thumbnail.
-
-<sub>Whisper · FFmpeg · MoviePy · Hugging Face · Streamlit</sub>
-
+<td width="50%">
+<h3>🤖 Agentic AI Systems</h3>
+Autonomous agents, multi-agent workflows and intelligent decision systems.
 </td>
-<td width="50%" valign="top">
-
-#### 🛡️ AI Intrusion Detection
-Watches network traffic and host logs together. ML anomaly detection catches the unknown; signature rules catch the known.
-
-<sub>Python · Scikit-learn · PyTorch · Real-time + batch</sub>
-
+<td width="50%">
+<h3>🧠 Enterprise AI</h3>
+LLM-powered applications, RAG pipelines and intelligent investigation systems.
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### 🦠 Multi-Agent Malware Detection
-A team of LangGraph agents analyses each sample. The dashboard's charts are hand-built in pure HTML/CSS/SVG.
-
-<sub>LangGraph · Streamlit · Flask</sub>
-
+<td width="50%">
+<h3>📈 Autonomous Trading</h3>
+Market intelligence, strategy analysis and algorithmic paper trading.
 </td>
-<td width="50%" valign="top">
-
-#### 🎓 CodeJay
-A coding school and community in one: live code execution, XP and streaks, an AI study buddy, peer code review and verifiable certificates.
-
-<sub>Next.js · TypeScript · Postgres · Prisma · Redis · Socket.io · Judge0</sub>
-
+<td width="50%">
+<h3>🎓 CodeJay</h3>
+Building an AI-powered educational ecosystem.
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>🏢 Enterprise work</b></summary>
-<br/>
+---
 
-Production Python automation for **MicroStrategy → Axway SFTP → SMB/NAS** file delivery. It pulls credentials from CyberArk EPV, routes each subscription to its own destination, verifies checksums, retries on failure, and uses the MicroStrategy REST API to pick up completed jobs only.
-
-</details>
-
-<br/>
-
-## 🧰 Stack
+### 📊 GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,bash,pytorch,sklearn,nextjs,react,tailwind,nodejs,flask,postgres,redis,docker,linux,githubactions&perline=15" />
-</p>
-
-<br/>
-
-## 📈 Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&hide_title=true&bg_color=0a1235&icon_color=00d4ff&text_color=c9d1d9&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&hide_title=true&bg_color=0a1235&text_color=c9d1d9&langs_count=6" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=codejay411&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codejay411&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake-dark.svg" />
-    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/snake.svg" />
-  </picture>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codejay411&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
 
-<br/>
+---
 
-## 🎥 Latest on YouTube
+### 🔭 CURRENTLY BUILDING
 
-<!-- YOUTUBE:START -->
-<!-- YOUTUBE:END -->
+`AGENTIC AI` &nbsp; `LLM APPLICATIONS` &nbsp; `AUTONOMOUS SYSTEMS` &nbsp; `CODEJAY`
 
-<br/>
+---
 
-<p align="center"><sub>Open to ideas on automation, AI security and creator tools. Say hi. ⚡</sub></p>
+<p align="center">
+  <b>Think. Build. Experiment. Repeat.</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00D4FF&height=100&section=footer" width="100%" />
+</p>
